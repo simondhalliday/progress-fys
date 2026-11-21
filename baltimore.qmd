@@ -13,6 +13,10 @@ include-in-header:
         border-radius: 4px;
         background: var(--bg-alt);
       }
+      /* Tint the basemap only, keeping markers, labels in popups, and controls clear. */
+      #map .leaflet-tile-pane {
+        filter: grayscale(100%) sepia(35%) saturate(70%) contrast(90%) brightness(105%);
+      }
       .leaflet-popup-content-wrapper {
         border-radius: 4px;
         font-family: 'Open Sans', system-ui, sans-serif;
