@@ -40,7 +40,7 @@ description: "Assignments — FYS: Progress"
         </div>
         <div>
           <div class="assignment-card__title">Progress Data Project</div>
-          <p class="assignment-card__desc">Individual project. Measure or make progress on a question of your choosing. Presented in class in early December; written report due December 8.</p>
+          <p class="assignment-card__desc">Individual project. Measure or make progress on a question of your choosing. Presented in class in early December; written report due Friday, December 11.</p>
         </div>
       </div>
 
@@ -205,7 +205,7 @@ description: "Assignments — FYS: Progress"
 
     <p class="small text-mid mt-md">
       <strong>Due dates:</strong> Research question confirmed November 3 ·
-      Presentations December 3 and 8 (assigned day) · Written report due December 8.
+      Presentations December 3 and 8 (assigned day) · Written report due Friday, December 11.
     </p>
   </div>
 </section>
