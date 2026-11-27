@@ -164,8 +164,8 @@ Each note summarises the key concepts for the week, frames the readings, and inc
     <tr style="border-bottom:1px solid var(--rule);">
       <td style="padding:10px 16px 10px 0; color:var(--ink-light); font-weight:600;">20–22</td>
       <td style="padding:10px 16px 10px 0; color:var(--ink-light);">
-        <span style="font-family:var(--font-serif); font-size:0.95rem;">Environment, AI, and Maintenance</span>
-        <div style="font-size:0.78rem; margin-top:2px;">Nov 12: Ritchie + acid rain; Nov 17: Moll/Imas + Jones (Imas/Schaal optional); Nov 19: Thompson + Russell/Vinsel selections (R&amp;D labs optional)</div>
+        <span style="font-family:var(--font-serif); font-size:0.95rem;">Environment, AI, and Slowdown</span>
+        <div style="font-size:0.78rem; margin-top:2px;">Nov 12: Ritchie + acid rain; Nov 17: Moll/Imas + Jones (Imas/Schaal optional); Nov 19: Thompson (R&amp;D labs optional); Russell/Vinsel postponed to Dec 1</div>
       </td>
       <td style="padding:10px 0; color:var(--ink-light); white-space:nowrap;">Nov 12–19</td>
     </tr>
@@ -177,7 +177,7 @@ Each note summarises the key concepts for the week, frames the readings, and inc
       <td style="padding:10px 16px 10px 0; color:var(--ink-light); font-weight:600;">23–26</td>
       <td style="padding:10px 16px 10px 0; color:var(--ink-light);">
         <span style="font-family:var(--font-serif); font-size:0.95rem;">Synthesis + Data Project Presentations</span>
-        <div style="font-size:0.78rem; margin-top:2px;">Closing reflection: how has your thinking changed?</div>
+        <div style="font-size:0.78rem; margin-top:2px;">Dec 1: maintenance + Crawford on optimism. Presentations: Dec 3 and 8. Closing reflection: how has your thinking changed?</div>
       </td>
       <td style="padding:10px 0; color:var(--ink-light); white-space:nowrap;">Dec 1–10</td>
     </tr>
